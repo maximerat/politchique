@@ -19,6 +19,8 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       siteUrl: "https://www.candidatspresidentielles2027.fr",
+      // Google Analytics, chargé seulement après consentement (voir useConsentement).
+      gaId: "G-8BMF09DZ7L",
     },
   },
   modules: [

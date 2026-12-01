@@ -1,4 +1,6 @@
 <script setup lang="ts">
+const { rouvrir } = useConsentement();
+
 useSeoMeta({
   title: "A propos | Presidentielle francaise 2027",
   description:
@@ -30,14 +32,27 @@ useSeoMeta({
       </p>
     </UCard>
 
-    <UCard>
+    <UCard id="donnees">
       <template #header>
         <h2 class="text-lg font-semibold">Protection des donnees</h2>
       </template>
-      <p class="text-sm">
-        Aucune donnee personnelle nominative n'est conservee par le quiz de
-        proximite. Les reponses sont calculees localement dans le navigateur.
-      </p>
+      <div class="space-y-3 text-sm">
+        <p>
+          Aucune donnee personnelle nominative n'est conservee par le quiz de
+          proximite. Les reponses sont calculees localement dans le navigateur.
+        </p>
+        <p>
+          <strong>Mesure d'audience :</strong> si vous l'acceptez, le site
+          utilise Google Analytics pour compter les visites et les pages vues.
+          Google depose alors des cookies (<code>_ga</code>) et recoit des
+          donnees techniques de navigation (pages consultees, type d'appareil,
+          ville approximative). Sans votre accord, rien n'est charge ni depose.
+          Vous pouvez changer d'avis a tout moment avec le lien
+          <button type="button" class="underline" @click="rouvrir">
+            Gerer les cookies</button
+          >, aussi present en bas de chaque page.
+        </p>
+      </div>
     </UCard>
 
     <UCard>

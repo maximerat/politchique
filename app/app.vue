@@ -59,6 +59,8 @@ type DoorbellWindow = Window & {
   doorbell?: { show: () => void };
 };
 
+const { rouvrir: gererCookies } = useConsentement();
+
 const ouvrirContact = () => {
   (window as DoorbellWindow).doorbell?.show();
 };
@@ -164,12 +166,17 @@ onMounted(() => {
           <button type="button" class="hover:underline" @click="ouvrirContact">
             Contact
           </button>
+          ·
+          <button type="button" class="hover:underline" @click="gererCookies">
+            Gérer les cookies
+          </button>
           · La politique c'est chiant mais c'est important ·
           <NuxtLink to="https://github.com/maximerat/politchique"
             >GitHub</NuxtLink
           >
         </p>
       </footer>
+      <BandeauConsentement />
     </div>
   </UApp>
 </template>
