@@ -1017,20 +1017,20 @@ const results = computed(() => {
         ? 0
         : Math.round((1 - weightedDistanceSum / weightedMaxDistance) * 100);
 
-    const bestMatches = [...perQuestion]
-      .sort((a, b) => a.distance - b.distance)
-      .slice(0, 5);
-    const divergences = [...perQuestion]
+    // Toutes les questions comparées, de la plus proche à la plus éloignée.
+    const accords = [...perQuestion]
+      .filter((item) => item.distance <= 1)
+      .sort((a, b) => a.distance - b.distance);
+    const desaccords = [...perQuestion]
       .filter((item) => item.distance >= 2)
-      .sort((a, b) => b.distance - a.distance)
-      .slice(0, 3);
+      .sort((a, b) => b.distance - a.distance);
 
     return {
       candidate,
       proximity,
       comparees: perQuestion.length,
-      bestMatches,
-      divergences,
+      accords,
+      desaccords,
     };
   });
 
@@ -1056,6 +1056,40 @@ const resultatsNonClasses = computed(() =>
 );
 
 const topMatches = computed(() => resultatsClasses.value.slice(0, 3));
+
+// Candidat affiché dans le détail « toi / lui » : le premier du classement par
+// défaut, ou celui choisi dans le classement complet.
+const candidatCompareId = ref<string | null>(null);
+const resultatCompare = computed(
+  () =>
+    resultatsClasses.value.find(
+      (r) => r.candidate.id === candidatCompareId.value,
+    ) ?? resultatsClasses.value[0],
+);
+
+const comparerAvec = (id: string) => {
+  candidatCompareId.value = id;
+  nextTick(() =>
+    document
+      .getElementById("detail-comparaison")
+      ?.scrollIntoView({ behavior: "smooth", block: "start" }),
+  );
+};
+
+// Libellé court pour les tableaux de comparaison.
+const libelleCourt = (value: number | null) =>
+  value === 0 ? "Partagé" : getLabelForValue(value);
+
+const ecartLabel = (distance: number) =>
+  distance === 0
+    ? "Même position"
+    : distance === 1
+      ? "Proches"
+      : distance === 2
+        ? "Désaccord"
+        : distance === 3
+          ? "Fort désaccord"
+          : "Opposés";
 
 const userMarkedThemes = computed(() => {
   const byTheme = themes
@@ -1100,6 +1134,7 @@ const restartQuiz = () => {
   selectedPriorityThemes.value = [];
   currentIndex.value = 0;
   hasCalculated.value = false;
+  candidatCompareId.value = null;
 };
 
 useSeoMeta({
@@ -1389,40 +1424,133 @@ useSeoMeta({
           </div>
         </div>
 
-        <div v-if="topMatches[0]">
-          <h3 class="mb-2 font-semibold">
-            Pourquoi tu matches avec {{ topMatches[0].candidate.nom }}
-          </h3>
-          <ul class="list-disc space-y-2 pl-5 text-sm">
-            <li v-for="item in topMatches[0].bestMatches" :key="item.question.id">
-              {{ item.question.text }} (toi:
-              {{ getLabelForValue(item.userValue) }},
-              {{ topMatches[0].candidate.nom }}:
-              {{ getLabelForValue(item.candidateValue) }}) -
-              <a
-                :href="item.source.url"
-                target="_blank"
-                rel="noopener noreferrer"
+        <div v-if="resultatsClasses.length">
+          <h3 class="mb-1 font-semibold">Classement complet</h3>
+          <p class="mb-3 text-sm text-muted">
+            Clique sur un candidat pour comparer tes réponses aux siennes,
+            question par question.
+          </p>
+          <ol class="divide-y divide-gray-200 rounded border border-gray-200">
+            <li
+              v-for="(entry, rang) in resultatsClasses"
+              :key="entry.candidate.id"
+            >
+              <button
+                type="button"
+                class="fr-quiz__ligne"
+                :class="{
+                  'fr-quiz__ligne--active':
+                    resultatCompare?.candidate.id === entry.candidate.id,
+                }"
+                :aria-pressed="
+                  resultatCompare?.candidate.id === entry.candidate.id
+                "
+                @click="comparerAvec(entry.candidate.id)"
               >
-                source
-              </a>
+                <span class="w-6 shrink-0 text-right text-xs text-muted">
+                  {{ rang + 1 }}
+                </span>
+                <UAvatar
+                  :src="entry.candidate.photo"
+                  :alt="entry.candidate.nom"
+                  size="sm"
+                />
+                <span class="min-w-0 flex-1">
+                  <span class="block truncate font-medium">
+                    {{ entry.candidate.nom }}
+                  </span>
+                  <span class="block truncate text-xs text-muted">
+                    {{ entry.candidate.parti }} · {{ entry.comparees }}
+                    question{{ entry.comparees > 1 ? "s" : "" }}
+                  </span>
+                </span>
+                <span class="fr-quiz__jauge" aria-hidden="true">
+                  <span :style="{ width: `${entry.proximity}%` }" />
+                </span>
+                <strong class="w-11 shrink-0 text-right text-sm">
+                  {{ entry.proximity }}%
+                </strong>
+              </button>
             </li>
-          </ul>
+          </ol>
         </div>
 
-        <div v-if="topMatches[0]">
-          <h3 class="mb-2 font-semibold">Points de divergence principaux</h3>
-          <p
-            v-if="topMatches[0].divergences.length === 0"
-            class="text-sm text-muted"
-          >
-            Aucun écart important sur les questions comparées.
-          </p>
-          <ul class="list-disc space-y-2 pl-5 text-sm">
-            <li v-for="item in topMatches[0].divergences" :key="item.question.id">
-              {{ item.question.text }}
-            </li>
-          </ul>
+        <div v-if="resultatCompare" id="detail-comparaison" class="scroll-mt-24">
+          <div class="mb-3 flex flex-wrap items-center justify-between gap-3">
+            <h3 class="font-semibold">
+              Toi et {{ resultatCompare.candidate.nom }}
+              <span class="font-normal text-muted">
+                ({{ resultatCompare.proximity }}%)
+              </span>
+            </h3>
+            <UButton
+              :to="`/candidats/${resultatCompare.candidate.id}`"
+              size="xs"
+              variant="outline"
+              trailing-icon="i-lucide-arrow-right"
+            >
+              Voir la fiche
+            </UButton>
+          </div>
+
+          <div class="grid gap-4 lg:grid-cols-2">
+            <div v-for="bloc in [
+                {
+                  titre: 'Points de divergence',
+                  vide: 'Aucun désaccord marqué sur les questions comparées.',
+                  items: resultatCompare.desaccords,
+                  classe: 'fr-quiz__bloc--divergence',
+                },
+                {
+                  titre: 'Points d\'accord',
+                  vide: 'Aucune position proche sur les questions comparées.',
+                  items: resultatCompare.accords,
+                  classe: 'fr-quiz__bloc--accord',
+                },
+              ]"
+              :key="bloc.titre"
+              class="fr-quiz__bloc"
+              :class="bloc.classe"
+            >
+              <h4 class="mb-2 text-sm font-semibold">
+                {{ bloc.titre }} ({{ bloc.items.length }})
+              </h4>
+              <p v-if="bloc.items.length === 0" class="text-sm text-muted">
+                {{ bloc.vide }}
+              </p>
+              <ul class="space-y-3">
+                <li
+                  v-for="item in bloc.items"
+                  :key="item.question.id"
+                  class="text-sm"
+                >
+                  <p>{{ item.question.text }}</p>
+                  <dl class="mt-1 grid grid-cols-[auto_1fr] gap-x-2 text-xs">
+                    <dt class="text-muted">Toi</dt>
+                    <dd class="font-semibold">
+                      {{ libelleCourt(item.userValue) }}
+                    </dd>
+                    <dt class="text-muted">
+                      {{ resultatCompare.candidate.nom }}
+                    </dt>
+                    <dd class="font-semibold">
+                      {{ libelleCourt(item.candidateValue) }}
+                      <span class="font-normal text-muted">
+                        · {{ ecartLabel(item.distance) }} ·
+                        <a
+                          :href="item.source.url"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="underline"
+                          >source</a
+                        >
+                      </span>
+                    </dd>
+                  </dl>
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </UCard>
@@ -1509,3 +1637,61 @@ useSeoMeta({
     </UCard>
   </UContainer>
 </template>
+
+<style scoped>
+.fr-quiz__ligne {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fr-quiz__ligne:hover {
+  background: var(--fr-paper, #f8f6f1);
+}
+
+.fr-quiz__ligne--active {
+  background: #eef2ff;
+  box-shadow: inset 3px 0 0 var(--fr-bleu);
+}
+
+.fr-quiz__jauge {
+  display: none;
+  width: 6rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: rgba(11, 18, 32, 0.1);
+  overflow: hidden;
+}
+
+.fr-quiz__jauge span {
+  display: block;
+  height: 100%;
+  background: var(--fr-bleu);
+}
+
+@media (min-width: 640px) {
+  .fr-quiz__jauge {
+    display: block;
+  }
+}
+
+.fr-quiz__bloc {
+  border: 1px solid rgba(11, 18, 32, 0.12);
+  border-left-width: 4px;
+  border-radius: 4px;
+  padding: 0.75rem 0.9rem;
+}
+
+.fr-quiz__bloc--divergence {
+  border-left-color: var(--fr-rouge);
+}
+
+.fr-quiz__bloc--accord {
+  border-left-color: var(--fr-bleu);
+}
+
+</style>
