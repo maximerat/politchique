@@ -914,10 +914,30 @@ const getSourceForCandidate = (
 
 const comparerDeclaresUniquement = ref(true);
 
-const candidates = computed(() =>
+// Un candidat n'entre dans le quiz que si sa position est documentée sur au
+// moins la moitié des questions : en dessous, son score dépendrait surtout des
+// quelques sujets qu'il aborde.
+const SEUIL_DONNEES = Math.ceil(questions.length / 2);
+
+const positionsConnues = (id: string) =>
+  questions.filter((q) => q.positions[id] != null).length;
+
+const candidatsSelonStatut = computed(() =>
   comparerDeclaresUniquement.value
     ? candidats.filter((candidat) => candidat.statut === "declare")
     : candidats,
+);
+
+const candidates = computed(() =>
+  candidatsSelonStatut.value.filter(
+    (candidat) => positionsConnues(candidat.id) >= SEUIL_DONNEES,
+  ),
+);
+
+const candidatsExclus = computed(() =>
+  candidatsSelonStatut.value
+    .filter((candidat) => positionsConnues(candidat.id) < SEUIL_DONNEES)
+    .sort((a, b) => a.nom.localeCompare(b.nom, "fr")),
 );
 
 const selectedPriorityThemes = ref<Theme[]>([]);
@@ -1163,11 +1183,35 @@ useSeoMeta({
         />
         <span>
           Ne comparer qu'avec les
-          <strong>candidatures déclarées</strong> ({{ candidates.length }} sur
-          {{ candidats.length }}). Décoche pour inclure les candidatures
-          pressenties et retirées.
+          <strong>candidatures déclarées</strong>. Décoche pour inclure les
+          candidatures pressenties et retirées.
         </span>
       </label>
+
+      <div
+        v-if="candidatsExclus.length"
+        class="mt-4 space-y-2 rounded border border-dashed border-gray-300 px-3 py-3 text-sm"
+      >
+        <p>
+          <strong>{{ candidates.length }} candidats comparés.</strong>
+          {{ candidatsExclus.length }}
+          {{ candidatsExclus.length > 1 ? "sont exclus" : "est exclu" }} du quiz
+          faute de positions documentées (moins de {{ SEUIL_DONNEES }} questions
+          sur {{ questions.length }}) : leur programme est sommaire ou centré
+          sur un seul thème. Consulte leur fiche :
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <UButton
+            v-for="candidat in candidatsExclus"
+            :key="candidat.id"
+            :to="`/candidats/${candidat.id}`"
+            size="xs"
+            variant="outline"
+          >
+            {{ candidat.nom }}
+          </UButton>
+        </div>
+      </div>
     </UCard>
 
     <UCard>
@@ -1405,6 +1449,11 @@ useSeoMeta({
         <li>
           « Sans avis » retire la question de ton calcul ; « Partagé » est une
           vraie réponse, comparée aux candidats eux-mêmes au centre.
+        </li>
+        <li>
+          Les candidats dont la position est documentée sur moins de
+          {{ SEUIL_DONNEES }} questions sur {{ questions.length }} sont exclus
+          du quiz ; ils restent listés à l'étape 1 avec un lien vers leur fiche.
         </li>
         <li>
           Le score ne porte que sur les questions comparables. Un candidat
