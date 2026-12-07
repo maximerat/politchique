@@ -14,7 +14,8 @@ type Question = {
   id: string;
   theme: Theme;
   text: string;
-  positions: Record<string, number>;
+  // null : position inconnue (non documentée par une source).
+  positions: Record<string, number | null>;
   sources: Record<string, { label: string; url: string }>;
 };
 
@@ -36,9 +37,11 @@ const candidateSources: Record<string, { label: string; url: string }> =
     candidats.map((candidat) => [candidat.id, candidat.source]),
   );
 
+// Un candidat absent de la liste a une position inconnue (null), et non pas
+// neutre : il n'est pas comparé sur cette question.
 function buildPositions(
   values: Record<string, number>,
-): Record<string, number> {
+): Record<string, number | null> {
   if (import.meta.dev) {
     for (const id of Object.keys(values)) {
       if (!candidateIdSet.has(id)) {
@@ -47,7 +50,9 @@ function buildPositions(
     }
   }
 
-  return Object.fromEntries(candidateIds.map((id) => [id, values[id] ?? 0]));
+  return Object.fromEntries(
+    candidateIds.map((id) => [id, values[id] ?? null]),
+  );
 }
 
 const questions: Question[] = [
@@ -76,7 +81,6 @@ const questions: Question[] = [
       "marine-tondelier": -2,
       "segolene-royal": -1,
       "laurent-wauquiez": 2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 0,
       "raphael-glucksmann": 0,
       "olivier-faure": -1,
@@ -120,7 +124,6 @@ const questions: Question[] = [
       "marine-tondelier": 2,
       "segolene-royal": 1,
       "laurent-wauquiez": -1,
-      "clara-egger": 0,
       "antoine-mikolajczak": 0,
       "raphael-glucksmann": 1,
       "olivier-faure": 2,
@@ -155,7 +158,6 @@ const questions: Question[] = [
       "marine-tondelier": 2,
       "segolene-royal": 1,
       "laurent-wauquiez": -2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 0,
       "raphael-glucksmann": 1,
       "olivier-faure": 2,
@@ -197,7 +199,6 @@ const questions: Question[] = [
       "marine-tondelier": -2,
       "segolene-royal": -1,
       "laurent-wauquiez": 2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 0,
       "raphael-glucksmann": -1,
       "olivier-faure": -1,
@@ -240,7 +241,6 @@ const questions: Question[] = [
       "marine-tondelier": -1,
       "segolene-royal": 1,
       "laurent-wauquiez": 2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 0,
       "raphael-glucksmann": 0,
       "olivier-faure": 0,
@@ -280,7 +280,6 @@ const questions: Question[] = [
       "marine-tondelier": 2,
       "segolene-royal": 0,
       "laurent-wauquiez": -2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 1,
       "raphael-glucksmann": -1,
       "olivier-faure": 0,
@@ -316,7 +315,6 @@ const questions: Question[] = [
       "marine-tondelier": -2,
       "segolene-royal": 0,
       "laurent-wauquiez": 2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 2,
       "raphael-glucksmann": 0,
       "olivier-faure": 0,
@@ -353,7 +351,6 @@ const questions: Question[] = [
       "marine-tondelier": -2,
       "segolene-royal": -2,
       "laurent-wauquiez": 0,
-      "clara-egger": 0,
       "antoine-mikolajczak": -1,
       "raphael-glucksmann": -2,
       "olivier-faure": -2,
@@ -396,7 +393,6 @@ const questions: Question[] = [
       "marine-tondelier": 2,
       "segolene-royal": 1,
       "laurent-wauquiez": -2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 0,
       "raphael-glucksmann": 2,
       "olivier-faure": 1,
@@ -509,7 +505,6 @@ const questions: Question[] = [
       "marine-tondelier": 2,
       "segolene-royal": 1,
       "laurent-wauquiez": -2,
-      "clara-egger": 0,
       "antoine-mikolajczak": 0,
       "raphael-glucksmann": 2,
       "olivier-faure": 2,
@@ -892,13 +887,20 @@ const questions: Question[] = [
   },
 ];
 
-const likertOptions = [
+// « Partagé » est une vraie position (au centre) ; « Sans avis » retire la
+// question du calcul.
+const likertOptions: Array<{ value: number | null; label: string }> = [
   { value: -2, label: "Pas du tout d'accord" },
   { value: -1, label: "Plutôt pas d'accord" },
-  { value: 0, label: "Neutre / je ne sais pas" },
+  { value: 0, label: "Partagé / ni d'accord ni pas d'accord" },
   { value: 1, label: "Plutôt d'accord" },
   { value: 2, label: "Tout à fait d'accord" },
+  { value: null, label: "Sans avis (question ignorée)" },
 ];
+
+// En dessous de ce nombre de questions comparables, un candidat n'est pas
+// classé : son score reposerait sur trop peu de positions connues.
+const MIN_QUESTIONS_COMPAREES = 5;
 
 const getSourceForCandidate = (
   question: Question,
@@ -919,7 +921,8 @@ const candidates = computed(() =>
 );
 
 const selectedPriorityThemes = ref<Theme[]>([]);
-const answers = reactive<Record<string, number>>({});
+// undefined : pas encore répondu ; null : « sans avis ».
+const answers = reactive<Record<string, number | null>>({});
 const currentIndex = ref(0);
 const hasCalculated = ref(false);
 
@@ -927,7 +930,7 @@ const currentQuestion = computed(
   () => questions[currentIndex.value] ?? questions[0]!,
 );
 const answeredCount = computed(
-  () => questions.filter((q) => typeof answers[q.id] === "number").length,
+  () => questions.filter((q) => answers[q.id] !== undefined).length,
 );
 const progress = computed(() => (answeredCount.value / questions.length) * 100);
 const allAnswered = computed(() => answeredCount.value === questions.length);
@@ -951,30 +954,42 @@ const togglePriorityTheme = (theme: Theme) => {
 const getWeight = (theme: Theme) =>
   selectedPriorityThemes.value.includes(theme) ? 1.5 : 1;
 
-const getLabelForValue = (value: number) =>
-  likertOptions.find((o) => o.value === value)?.label ?? "Neutre";
+const getLabelForValue = (value: number | null) =>
+  value === null
+    ? "Position inconnue"
+    : (likertOptions.find((o) => o.value === value)?.label ?? "Partagé");
+
+const questionsAvecAvis = computed(
+  () => questions.filter((q) => typeof answers[q.id] === "number").length,
+);
 
 const results = computed(() => {
   const computedResults = candidates.value.map((candidate) => {
     let weightedDistanceSum = 0;
     let weightedMaxDistance = 0;
 
-    const perQuestion = questions.map((question) => {
-      const userValue = answers[question.id] ?? 0;
-      const candidateValue = question.positions[candidate.id] ?? 0;
+    // Seules les questions où l'on connaît à la fois ta réponse et la position
+    // du candidat entrent dans le calcul.
+    const perQuestion = questions.flatMap((question) => {
+      const userValue = answers[question.id];
+      const candidateValue = question.positions[candidate.id] ?? null;
+      if (typeof userValue !== "number" || candidateValue === null) return [];
+
       const weight = getWeight(question.theme);
       const distance = Math.abs(userValue - candidateValue);
 
       weightedDistanceSum += distance * weight;
       weightedMaxDistance += 4 * weight;
 
-      return {
-        question,
-        userValue,
-        candidateValue,
-        distance,
-        source: getSourceForCandidate(question, candidate.id),
-      };
+      return [
+        {
+          question,
+          userValue,
+          candidateValue,
+          distance,
+          source: getSourceForCandidate(question, candidate.id),
+        },
+      ];
     });
 
     const proximity =
@@ -986,21 +1001,41 @@ const results = computed(() => {
       .sort((a, b) => a.distance - b.distance)
       .slice(0, 5);
     const divergences = [...perQuestion]
+      .filter((item) => item.distance >= 2)
       .sort((a, b) => b.distance - a.distance)
       .slice(0, 3);
 
     return {
       candidate,
       proximity,
+      comparees: perQuestion.length,
       bestMatches,
       divergences,
     };
   });
 
-  return computedResults.sort((a, b) => b.proximity - a.proximity);
+  return computedResults.sort(
+    (a, b) => b.proximity - a.proximity || b.comparees - a.comparees,
+  );
 });
 
-const topMatches = computed(() => results.value.slice(0, 3));
+// Un candidat n'est classé que s'il a assez de positions connues parmi les
+// questions où tu as donné un avis.
+const seuilComparaison = computed(() =>
+  Math.min(MIN_QUESTIONS_COMPAREES, questionsAvecAvis.value),
+);
+const resultatsClasses = computed(() =>
+  results.value.filter(
+    (r) => r.comparees > 0 && r.comparees >= seuilComparaison.value,
+  ),
+);
+const resultatsNonClasses = computed(() =>
+  results.value
+    .filter((r) => !resultatsClasses.value.includes(r))
+    .sort((a, b) => a.candidate.nom.localeCompare(b.candidate.nom, "fr")),
+);
+
+const topMatches = computed(() => resultatsClasses.value.slice(0, 3));
 
 const userMarkedThemes = computed(() => {
   const byTheme = themes
@@ -1157,11 +1192,11 @@ useSeoMeta({
         <div class="space-y-2">
           <label
             v-for="option in likertOptions"
-            :key="option.value"
+            :key="String(option.value)"
             class="flex cursor-pointer items-center gap-2 rounded border border-gray-200 px-3 py-2 text-sm"
           >
             <input
-              v-model.number="answers[currentQuestion.id]"
+              v-model="answers[currentQuestion.id]"
               type="radio"
               class="accent-red-600"
               :name="currentQuestion.id"
@@ -1246,6 +1281,12 @@ useSeoMeta({
                 Proximité estimée :
                 <strong>{{ entry.proximity }}%</strong>
               </p>
+              <p class="text-xs text-muted">
+                Comparé sur {{ entry.comparees }} question{{
+                  entry.comparees > 1 ? "s" : ""
+                }}
+                sur {{ questionsAvecAvis }}
+              </p>
               <UButton
                 :to="`/candidats/${entry.candidate.id}`"
                 size="xs"
@@ -1256,6 +1297,35 @@ useSeoMeta({
                 Voir la fiche
               </UButton>
             </UCard>
+          </div>
+        </div>
+
+        <p
+          v-if="topMatches.length === 0"
+          class="rounded border border-dashed border-gray-300 px-4 py-6 text-center text-sm text-muted"
+        >
+          Pas assez de réponses avec un avis pour établir une proximité. Réponds
+          à davantage de questions autrement que par « Sans avis ».
+        </p>
+
+        <div v-if="resultatsNonClasses.length && questionsAvecAvis > 0">
+          <h3 class="mb-2 font-semibold">Non classés faute de positions connues</h3>
+          <p class="mb-2 text-sm text-muted">
+            Ces candidats ont moins de {{ seuilComparaison }} positions
+            documentées parmi les questions où tu as donné un avis. Leur
+            programme est souvent sommaire ou centré sur un seul thème : consulte
+            leur fiche.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <UButton
+              v-for="entry in resultatsNonClasses"
+              :key="entry.candidate.id"
+              :to="`/candidats/${entry.candidate.id}`"
+              size="xs"
+              variant="outline"
+            >
+              {{ entry.candidate.nom }} ({{ entry.comparees }})
+            </UButton>
           </div>
         </div>
 
@@ -1275,15 +1345,15 @@ useSeoMeta({
           </div>
         </div>
 
-        <div v-if="results[0]">
+        <div v-if="topMatches[0]">
           <h3 class="mb-2 font-semibold">
-            Pourquoi tu matches avec {{ results[0].candidate.nom }}
+            Pourquoi tu matches avec {{ topMatches[0].candidate.nom }}
           </h3>
           <ul class="list-disc space-y-2 pl-5 text-sm">
-            <li v-for="item in results[0].bestMatches" :key="item.question.id">
+            <li v-for="item in topMatches[0].bestMatches" :key="item.question.id">
               {{ item.question.text }} (toi:
               {{ getLabelForValue(item.userValue) }},
-              {{ results[0].candidate.nom }}:
+              {{ topMatches[0].candidate.nom }}:
               {{ getLabelForValue(item.candidateValue) }}) -
               <a
                 :href="item.source.url"
@@ -1296,10 +1366,16 @@ useSeoMeta({
           </ul>
         </div>
 
-        <div v-if="results[0]">
+        <div v-if="topMatches[0]">
           <h3 class="mb-2 font-semibold">Points de divergence principaux</h3>
+          <p
+            v-if="topMatches[0].divergences.length === 0"
+            class="text-sm text-muted"
+          >
+            Aucun écart important sur les questions comparées.
+          </p>
           <ul class="list-disc space-y-2 pl-5 text-sm">
-            <li v-for="item in results[0].divergences" :key="item.question.id">
+            <li v-for="item in topMatches[0].divergences" :key="item.question.id">
               {{ item.question.text }}
             </li>
           </ul>
@@ -1321,9 +1397,19 @@ useSeoMeta({
         </li>
         <li>Pondération ×1,5 pour tes thèmes prioritaires (max 3).</li>
         <li>
-          Une position à 0 signifie « neutre » ou « non documentée » : faute de
-          source, les candidats au programme sommaire ou mono-thématique sont
-          placés au centre sur les questions qu'ils n'abordent pas.
+          Une position <strong>inconnue</strong> (le candidat ne s'est pas
+          exprimé, ou aucune source ne le documente) n'est jamais assimilée à
+          une position « partagée » : la question est simplement retirée de la
+          comparaison avec ce candidat.
+        </li>
+        <li>
+          « Sans avis » retire la question de ton calcul ; « Partagé » est une
+          vraie réponse, comparée aux candidats eux-mêmes au centre.
+        </li>
+        <li>
+          Le score ne porte que sur les questions comparables. Un candidat
+          comparé sur moins de {{ MIN_QUESTIONS_COMPAREES }} questions n'est pas
+          classé, et chaque résultat indique sur combien de questions il repose.
         </li>
         <li>Chaque position renvoie vers une source ou la fiche candidat.</li>
         <li>
