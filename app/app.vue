@@ -37,8 +37,9 @@ type DoorbellOptions = {
 // du pied de page.
 const doorbellStrings: Record<string, string> = {
   title: "Nous contacter",
+  // Doorbell insère ce texte tel quel en HTML : le style est donc en ligne.
   "intro-text":
-    "Ce site est un projet personnel et indépendant : je ne suis affilié à aucun candidat, parti ou mouvement politique. Une erreur, une source à ajouter, une remarque ? Écrivez-moi.",
+    '<p style="margin:0 0 12px;font-size:13px;line-height:1.45;color:#4b5563">Ce site est un projet personnel et indépendant : je ne suis affilié à aucun candidat, parti ou mouvement politique. Une erreur, une source à ajouter, une remarque ? Écrivez-moi.</p>',
   "feedback-button-text": "Contact",
   "feedback-textarea-placeholder": "Votre message…",
   "email-input-placeholder": "Votre adresse e-mail",
