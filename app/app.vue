@@ -37,6 +37,8 @@ type DoorbellOptions = {
 // du pied de page.
 const doorbellStrings: Record<string, string> = {
   title: "Nous contacter",
+  "intro-text":
+    "Ce site est un projet personnel et indépendant : je ne suis affilié à aucun candidat, parti ou mouvement politique. Une erreur, une source à ajouter, une remarque ? Écrivez-moi.",
   "feedback-button-text": "Contact",
   "feedback-textarea-placeholder": "Votre message…",
   "email-input-placeholder": "Votre adresse e-mail",
