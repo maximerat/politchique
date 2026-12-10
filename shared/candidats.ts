@@ -452,8 +452,9 @@ export const candidats: Candidat[] = [
     photo: "/photos/karim-bouamrane.jpg",
     resume:
       "Synthèse neutre des positions de Karim Bouamrane et de La France Humaine et Forte, avec sources et état des procédures.",
-    statut: "declare",
-    statutDetail: "Candidature déclarée le 9 juin 2026.",
+    statut: "retire",
+    statutDetail:
+      "Candidat depuis le 9 juin 2026, il a retiré sa candidature le 3 décembre 2026 et soutient Raphaël Glucksmann.",
     programme: "detaille",
     source: {
       label: "Karim Bouamrane — La France Humaine et Forte",

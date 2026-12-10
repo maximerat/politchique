@@ -15,7 +15,7 @@ photoSource: https://commons.wikimedia.org/wiki/Special:FilePath/Karim%20Bouamra
   />
 </div>
 
-Cette fiche reprend les orientations présentées par **Karim Bouamrane** dans le manifeste de campagne de **La France Humaine et Forte**, ainsi que son bilan municipal à Saint-Ouen-sur-Seine. Le manifeste expose une ligne politique et des priorités ; il ne constitue pas, à ce stade, un programme présidentiel entièrement chiffré mesure par mesure.
+Cette fiche reprend les orientations qu'avait présentées **Karim Bouamrane** dans le manifeste de campagne de **La France Humaine et Forte**, ainsi que son bilan municipal à Saint-Ouen-sur-Seine. Le manifeste expose une ligne politique et des priorités ; il ne constitue pas, à ce stade, un programme présidentiel entièrement chiffré mesure par mesure.
 
 <details open>
 <summary><strong>Parti</strong></summary>
@@ -24,7 +24,10 @@ Cette fiche reprend les orientations présentées par **Karim Bouamrane** dans l
 - **Parti d'origine :** Parti socialiste
 - **Fonction locale :** maire de Saint-Ouen-sur-Seine
 - **Autres fonctions :** conseiller départemental de Seine-Saint-Denis ; vice-président du conseil départemental chargé de la culture ; président du conseil de surveillance de la Société des Grands Projets selon la fiche OCDE consultée.
-- **Statut présidentiel :** candidat déclaré à l'élection présidentielle de 2027.
+- **Statut présidentiel :** **candidature retirée** le **jeudi 3 décembre 2026**, annoncée sur BFMTV. Il avait déclaré sa candidature le 9 juin 2026. ([franceinfo][15], [LCP][16])
+- **Motifs du retrait :** il juge que l'élection « n'est pas une histoire d'ego » et que Raphaël Glucksmann est « le mieux placé pour faire gagner la social-démocratie ». Sa candidature n'avait pas décollé dans les sondages (moins de 1 % des intentions de vote selon un sondage OpinionWay récent). ([franceinfo][15], [LCP][16])
+- **Soutien :** il **soutient Raphaël Glucksmann**, dont il dit partager « 90 % » des positions (Ukraine, sécurité, logement), et affirme n'avoir rien négocié en échange de ce ralliement. ([franceinfo][15], [LCP][16])
+- **Suite :** il reste maire de Saint-Ouen-sur-Seine et devait participer au meeting du PS et de Place publique à La Villette (Paris) le dimanche 6 décembre 2026. ([franceinfo][15])
 - **Référence principale :** [Karim Bouamrane 2027 — La France Humaine et Forte](https://www.lafrancehumaineetforte.fr/)
 
 </details>
@@ -144,6 +147,8 @@ Cette fiche reprend les orientations présentées par **Karim Bouamrane** dans l
 - **Le Parisien — Menaces de mort** — article sur la plainte déposée par Karim Bouamrane après des insultes et menaces. ([Le Parisien][11])
 - **Le Parisien — Ancienne plainte pour diffamation** — article sur une plainte annoncée en 2014 après des propos publiés en ligne. ([Le Parisien][12])
 - **Parti socialiste — Désarmer les GAFAM et frapper Amazon** — contribution signée par Karim Bouamrane, alors maire de Saint-Ouen et membre des instances nationales du PS. ([Parti socialiste][13])
+- **franceinfo — Retrait de la candidature** — annonce du 3 décembre 2026 sur BFMTV et ralliement à Raphaël Glucksmann. ([franceinfo][15])
+- **LCP — Retrait de la candidature** — motifs, sondages et soutien à Raphaël Glucksmann. ([LCP][16])
 - **La France Humaine et Forte — Photo officielle** — image utilisée dans cette fiche. ([La France Humaine et Forte][14])
 
 </details>
@@ -162,6 +167,8 @@ Cette fiche reprend les orientations présentées par **Karim Bouamrane** dans l
 [12]: https://www.leparisien.fr/seine-saint-denis-93/l-ancien-candidat-ps-porte-plainte-01-10-2014-4177325.php "L'ancien candidat PS porte plainte"
 [13]: https://www.parti-socialiste.fr/d_sarmer_les_gafam_et_frapper_amazon "Désarmer les GAFAM et frapper Amazon — Parti socialiste"
 [14]: https://www.lafrancehumaineetforte.fr/kb_bleu_hero.jpeg "Photo officielle Karim Bouamrane"
+[15]: https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann"
+[16]: https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et "Présidentielle 2027 : Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann"
 
 ---
 

@@ -24,7 +24,7 @@ Cette fiche reprend les orientations portées par **Raphaël Glucksmann**, cofon
 - **Annonce :** le **23 août 2026**, au journal de 20 h de TF1 : « Oui, je suis candidat », « pour **relever la France** ». ([franceinfo][1], [France 24][3])
 - **Primaire :** il a concouru à la **primaire fermée de l'espace social-démocrate**, organisée par le **PS**, **Place publique** et la Gauche républicaine et socialiste ; le scrutin en ligne, prévu les 9 et 10 octobre 2026, a été prolongé jusqu'au 11 octobre après une cyberattaque. ([LCP][2], [Wikipédia][7])
 - **Résultat (11 octobre 2026) :** Raphaël Glucksmann est désigné **dès le premier tour** avec **66,17 %** des voix, devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %) et Jérôme Guedj (5,83 %) ; participation de 89,83 % sur 134 456 inscrits. Il n'y a pas eu de second tour. ([Wikipédia][7])
-- **Ralliements :** Olivier Faure, Ségolène Royal (soutien conditionnel), Jérôme Guedj et Emmanuel Maurel se sont retirés et le soutiennent. ([Wikipédia][8])
+- **Ralliements :** Olivier Faure, Ségolène Royal (soutien conditionnel), Jérôme Guedj et Emmanuel Maurel se sont retirés et le soutiennent. ([Wikipédia][8]) **Karim Bouamrane** (La France Humaine et Forte) a retiré sa propre candidature le 3 décembre 2026 pour le soutenir. ([franceinfo][9])
 - **Ne pas confondre :** cette primaire fermée est **distincte** de la [primaire de la gauche unitaire](/primaires) du 11 octobre 2026, à laquelle Place publique n'a jamais participé.
 - **Candidatures non abouties :** Philippe Brun, suspendu du PS le 16 septembre 2026, et Fabien Verdier, faute de parrainages internes, n'ont pas concouru. ([Wikipédia][7])
 - **Soutiens mis en avant :** Daniel Cohn-Bendit et **Yannick Jadot**. ([Wikipédia][7])
@@ -111,6 +111,7 @@ Cette fiche reprend les orientations portées par **Raphaël Glucksmann**, cofon
 [6]: https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann "Raphaël Glucksmann — Wikipédia"
 [7]: https://fr.wikipedia.org/wiki/Primaire_pr%C3%A9sidentielle_socialiste_fran%C3%A7aise_de_2026 "Primaire présidentielle socialiste française de 2026 — Wikipédia"
 [8]: https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027 "Candidatures à l'élection présidentielle française de 2027 (Wikipédia)"
+[9]: https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann (franceinfo)"
 
 ---
 

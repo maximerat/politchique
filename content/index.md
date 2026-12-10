@@ -14,7 +14,6 @@ Chaque fiche précise si la **candidature est déclarée** (annonce publique), s
 - [Delphine Batho (Génération Écologie)](/candidats/delphine-batho)
 - [Olivier Becht (sans étiquette, centre)](/candidats/olivier-becht)
 - [Xavier Bertrand (Nous France)](/candidats/xavier-bertrand)
-- [Karim Bouamrane (La France Humaine et Forte)](/candidats/karim-bouamrane)
 - [Juan Branco (Les Ruches)](/candidats/juan-branco)
 - [Bernard Cazeneuve (La Convention)](/candidats/bernard-cazeneuve)
 - [Nicolas Dupont-Aignan (Debout la France)](/candidats/nicolas-dupont-aignan)
@@ -45,6 +44,7 @@ Chaque fiche précise si la **candidature est déclarée** (annonce publique), s
 ## Candidatures retirées
 
 - [Clémentine Autain (L'APRÈS)](/candidats/clementine-autain) : retrait le 11 juillet 2026
+- [Karim Bouamrane (La France Humaine et Forte)](/candidats/karim-bouamrane) : retrait le 3 décembre 2026, soutient Raphaël Glucksmann
 - [Olivier Faure (Parti socialiste)](/candidats/olivier-faure) : battu à la primaire, soutient Raphaël Glucksmann
 - [Jérôme Guedj (Parti socialiste)](/candidats/jerome-guedj) : battu à la primaire, soutient Raphaël Glucksmann
 - [Lydie Massard (Union démocratique bretonne)](/candidats/lydie-massard) : retrait le 9 septembre 2026
