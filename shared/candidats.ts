@@ -868,6 +868,25 @@ export const candidats: Candidat[] = [
       label: "LCP : annonce de candidature",
       url: "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
     },
+  },  {
+    id: "philippe-petit",
+    nom: "Philippe Petit",
+    parti: "Union des démocrates et écologistes de Martinique",
+    partiIcone: "i-lucide-tree-palm",
+    // Aucune photographie libre de droits identifiée : repli sur les initiales.
+    photo: "",
+    resume:
+      "Synthèse neutre de la candidature de Philippe Petit, pharmacien martiniquais et président de l'UDEM, avec sources et état des procédures.",
+    statut: "declare",
+    statutDetail:
+      "Intention annoncée publiquement fin 2022 ; candidat de l'UDEM, il cherche les 500 parrainages auprès des maires de l'Hexagone.",
+    programme: "detaille",
+    programmeDetail:
+      "27 propositions chiffrées en neuf thèmes (régions, école, entreprise, revenu minimum universel, sécurité, immigration, logement, environnement), avec un tableau de financement.",
+    source: {
+      label: "Outre-mer La 1ère : recherche des 500 signatures",
+      url: "https://la1ere.franceinfo.fr/martinique/presidentielle-2027-le-martiniquais-philippe-petit-cherche-les-500-signatures-pour-etre-candidat-1400938.html",
+    },
   },
 ];
 

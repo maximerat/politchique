@@ -30,6 +30,7 @@ Chaque fiche précise si la **candidature est déclarée** (annonce publique), s
 - [Jean-Luc Mélenchon (La France insoumise)](/candidats/jean-luc-melenchon)
 - [Antoine Mikolajczak (Équinoxe)](/candidats/antoine-mikolajczak)
 - [Manolo Mlekuz (Trajectoire)](/candidats/manolo-mlekuz)
+- [Philippe Petit (Union des démocrates et écologistes de Martinique)](/candidats/philippe-petit)
 - [Édouard Philippe (Horizons)](/candidats/edouard-philippe)
 - [Florian Philippot (Les Patriotes)](/candidats/florian-philippot)
 - [Gilles Platret (divers droite)](/candidats/gilles-platret)
