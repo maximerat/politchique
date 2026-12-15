@@ -3,7 +3,17 @@ title: Gilles Platret (divers droite)
 description: Synthèse neutre de la candidature de Gilles Platret, maire de Chalon-sur-Saône, avec sources et état des procédures.
 party: Divers droite
 partyIcon: i-lucide-landmark
+photo: /photos/gilles-platret.jpg
+photoSource: https://commons.wikimedia.org/wiki/File:GPlatret.jpg
 ---
+
+<div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+  <img
+    src="/photos/gilles-platret.jpg"
+    alt="Photo de Gilles Platret"
+    style="height: 10rem; width: 10rem; object-fit: cover; border-radius: 1rem; box-shadow: 0 2px 8px #0001;"
+  />
+</div>
 
 Cette fiche reprend les orientations portées par **Gilles Platret**, maire de **Chalon-sur-Saône** et ancien vice-président des Républicains, à partir de la couverture de son meeting de candidature et du communiqué qui l'a suivi. Les sources consultées exposent une **liste de mesures**, sans chiffrage ni calendrier.
 
@@ -64,6 +74,7 @@ Cette fiche reprend les orientations portées par **Gilles Platret**, maire de *
 - **Dijon Actualités** : communiqué du candidat et détail des propositions. ([Dijon Actualités][2])
 - **BFMTV (via Yahoo Actualités)** : mesures annoncées, livre et périple à venir. ([BFMTV][3])
 - **Wikipédia : Candidatures à l'élection présidentielle française de 2027** : date de déclaration et mandats. ([Wikipédia][4])
+- **Wikimedia Commons : photo** : photo de Jérémy Viger, licence CC0. ([Wikimedia Commons][5])
 
 </details>
 
@@ -71,6 +82,7 @@ Cette fiche reprend les orientations portées par **Gilles Platret**, maire de *
 [2]: https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/ "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée"
 [3]: https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-divers-droite-143342334.html "Présidentielle 2027 : le maire divers droite de Chalon-sur-Saône Gilles Platret annonce sa candidature (BFMTV)"
 [4]: https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027 "Candidatures à l'élection présidentielle française de 2027 (Wikipédia)"
+[5]: https://commons.wikimedia.org/wiki/File:GPlatret.jpg "Photo sur Wikimedia Commons"
 
 ---
 

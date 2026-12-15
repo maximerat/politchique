@@ -641,8 +641,7 @@ export const candidats: Candidat[] = [
     nom: "Fabien Verdier",
     parti: "Divers gauche",
     partiIcone: "i-lucide-map-pin",
-    // Aucune photographie libre de droits identifiée : repli sur les initiales.
-    photo: "",
+    photo: "/photos/fabien-verdier.jpg",
     resume:
       "Synthèse neutre des positions de Fabien Verdier, candidat à la primaire socialiste sur la justice territoriale, avec sources et état des procédures.",
     statut: "ecarte",
@@ -777,8 +776,7 @@ export const candidats: Candidat[] = [
     nom: "Gilles Platret",
     parti: "Divers droite",
     partiIcone: "i-lucide-landmark",
-    // Aucune photographie libre de droits identifiée : repli sur les initiales.
-    photo: "",
+    photo: "/photos/gilles-platret.jpg",
     resume:
       "Synthèse neutre de la candidature de Gilles Platret, maire de Chalon-sur-Saône, avec sources et état des procédures.",
     statut: "declare",
@@ -836,8 +834,7 @@ export const candidats: Candidat[] = [
     nom: "Manolo Mlekuz",
     parti: "Trajectoire",
     partiIcone: "i-lucide-route",
-    // Aucune photographie libre de droits identifiée : repli sur les initiales.
-    photo: "",
+    photo: "/photos/manolo-mlekuz.jpg",
     resume:
       "Synthèse neutre de la candidature de Manolo Mlekuz et du mouvement Trajectoire, centrée sur une nouvelle Constitution, avec sources et état des procédures.",
     statut: "declare",

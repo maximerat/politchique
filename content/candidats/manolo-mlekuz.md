@@ -3,7 +3,17 @@ title: Manolo Mlekuz (Trajectoire)
 description: Synthèse neutre de la candidature de Manolo Mlekuz et du mouvement Trajectoire, centrée sur une nouvelle Constitution, avec sources et état des procédures.
 party: Trajectoire
 partyIcon: i-lucide-route
+photo: /photos/manolo-mlekuz.jpg
+photoSource: https://commons.wikimedia.org/wiki/File:Portrait_de_Manolo_Mlekuz_01.png
 ---
+
+<div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+  <img
+    src="/photos/manolo-mlekuz.jpg"
+    alt="Photo de Manolo Mlekuz"
+    style="height: 10rem; width: 10rem; object-fit: cover; border-radius: 1rem; box-shadow: 0 2px 8px #0001;"
+  />
+</div>
 
 Cette fiche est présente parce que **Manolo Mlekuz a déclaré sa candidature** et que ce site recense les déclarations publiques, sans filtre d'importance. Étudiant de 20 ans, il porte avec le mouvement **Trajectoire** une candidature **mono-thématique** : l'écriture d'une **nouvelle Constitution** par des citoyens tirés au sort.
 
@@ -44,11 +54,13 @@ Cette fiche est présente parce que **Manolo Mlekuz a déclaré sa candidature**
 
 - **Wikipédia : Candidatures à l'élection présidentielle française de 2027** : mention de la candidature et du mouvement. ([Wikipédia][1])
 - **ICI Isère : « Il y a un vrai problème d'écoute »** : profil, proposition constitutionnelle et état des parrainages (30 octobre 2026). ([ICI Isère][2])
+- **Wikimedia Commons : photo** : capture VL Média (août 2026), licence CC BY 4.0. ([Wikimedia Commons][3])
 
 </details>
 
 [1]: https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027 "Candidatures à l'élection présidentielle française de 2027 (Wikipédia)"
 [2]: https://www.ici.fr/auvergne-rhone-alpes/isere-38/il-y-a-un-vrai-probleme-d-ecoute-a-20-ans-il-est-candidat-a-la-presidentielle-et-cherche-des-parrainages-en-isere-6140683 "« Il y a un vrai problème d'écoute » : à 20 ans il est candidat à la présidentielle et cherche des parrainages en Isère"
+[3]: https://commons.wikimedia.org/wiki/File:Portrait_de_Manolo_Mlekuz_01.png "Photo sur Wikimedia Commons"
 
 ---
 
