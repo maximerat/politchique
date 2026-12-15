@@ -21,6 +21,7 @@ Cette fiche reprend les grandes orientations présentées dans **L'Avenir en com
 <summary><strong>Parti</strong></summary>
 
 - **Parti :** La France insoumise
+- **Ralliements :** le parti **Génération.s** (85 % des adhérents, 23 novembre 2026) et **Les Écologistes** (67 % des adhérents, 13 décembre 2026), dont la candidate Marine Tondelier se retire. ([L'Express][26], [France 24][27]) Le NPA-L'Anticapitaliste de Philippe Poutou a aussi annoncé son soutien en juin 2026. ([Wikipédia][28])
 - **Référence principale :** [L'Avenir en commun, édition 2025](https://melenchon2027.fr/programme2025/livre/)
 
 </details>
@@ -105,6 +106,8 @@ Les sources citées ici font état d'une **condamnation pénale** de Jean-Luc M�
 <details open>
 <summary><strong>Sources</strong></summary>
 
+- **L'Express : ralliement de Génération.s** (23 novembre 2026). ([L'Express][26])
+- **France 24 : ralliement des Écologistes** (13 décembre 2026). ([France 24][27])
 - **L'Avenir en commun, édition 2025** — programme central de La France insoumise pour la séquence 2027. ([LFI][1])
 - **Introduction de L'Avenir en commun 2025** — présentation de la méthode, de l'historique et de l'architecture du programme. ([LFI][2])
 - **6e République / Assemblée constituante** — proposition de convocation d'une Constituante et de référendum. ([LFI][3])
@@ -158,6 +161,9 @@ Les sources citées ici font état d'une **condamnation pénale** de Jean-Luc M�
 [23]: https://commons.wikimedia.org/wiki/File:Jean-Luc_M%C3%A9lenchon_(Place_au_Peuple)_001.jpg "Jean-Luc Mélenchon (Place au Peuple) 001.jpg"
 [24]: https://melenchon.fr/biographie/ "Biographie — Jean-Luc Mélenchon"
 [25]: https://www.cnews.fr/france/2026-05-27/assistants-parlementaires-de-jean-luc-melenchon-les-juges-cloturent-linstruction "Assistants parlementaires de Jean-Luc Mélenchon : les juges clôturent l'instruction, sans mise en examen"
+[26]: https://actu.orange.fr/politique/presidentielle-2027-le-parti-de-benoit-hamon-apporte-son-soutien-a-la-candidature-de-jean-luc-melenchon-l-express-via-6medias-CNT000002u0ZY7.html "Présidentielle 2027 : le parti de Benoît Hamon apporte son soutien à la candidature de Jean-Luc Mélenchon (L'Express)"
+[27]: https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon (France 24)"
+[28]: https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027 "Candidatures à l'élection présidentielle française de 2027 (Wikipédia)"
 
 ---
 

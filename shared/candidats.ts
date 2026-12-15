@@ -185,7 +185,8 @@ export const candidats: Candidat[] = [
     resume:
       "Synthèse des positions de Marine Le Pen et du RN, avec sources et état des procédures.",
     statut: "declare",
-    statutDetail: "Candidature confirmée le 7 juillet 2026.",
+    statutDetail:
+      "Candidature confirmée le 7 juillet 2026, jour de sa condamnation en appel ; la peine d'inéligibilité ferme étant déjà purgée, elle est éligible, mais son pourvoi en cassation doit être examiné avant le premier tour.",
     programme: "detaille",
     source: {
       label: "RN — 22 mesures",
@@ -367,9 +368,9 @@ export const candidats: Candidat[] = [
     photo: "/photos/marine-tondelier.jpg",
     resume:
       "Synthèse neutre des positions de Marine Tondelier et des Écologistes, avec sources et état des procédures.",
-    statut: "declare",
+    statut: "retire",
     statutDetail:
-      "Candidature déclarée le 22 octobre 2025, puis désignée le 8 décembre 2025 avec 86 % des voix pour la primaire de la gauche unitaire ; ce processus ayant été abandonné, Les Écologistes l'ont désignée candidate à la présidentielle le 21 septembre 2026.",
+      "Désignée candidate des Écologistes le 21 septembre 2026, elle se retire le 13 décembre 2026 après l'approbation par 67 % des adhérents d'un accord de coalition avec La France insoumise, et soutient Jean-Luc Mélenchon.",
     programme: "detaille",
     source: {
       label: "Marine Tondelier — Site de campagne",
@@ -869,6 +870,25 @@ export const candidats: Candidat[] = [
       url: "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
     },
   },  {
+    id: "erwan-rohou",
+    nom: "Erwan Rohou",
+    parti: "Mouvement écologiste indépendant",
+    partiIcone: "i-lucide-sprout",
+    photo: "/photos/erwan-rohou.jpg",
+    resume:
+      "Synthèse neutre de la candidature d'Erwan Rohou et du Mouvement écologiste indépendant, avec sources et état des procédures.",
+    statut: "declare",
+    statutDetail:
+      "Présenté comme candidat du Mouvement écologiste indépendant le 11 septembre 2026 à Strasbourg ; il dit disposer de trois promesses de parrainage sur les 500 nécessaires.",
+    programme: "sommaire",
+    programmeDetail:
+      "Programme annoncé en dix points autour du respect des principes démocratiques et de l'écologie ; seules quelques mesures sont documentées (gratuité des transports publics).",
+    source: {
+      label: "L'essentiel : annonce de candidature",
+      url: "https://www.lessentiel.lu/fr/story/luxembourgfrance-un-employe-du-luxembourg-candidat-a-la-presidentielle-en-france-103633662",
+    },
+  },
+  {
     id: "philippe-petit",
     nom: "Philippe Petit",
     parti: "Union des démocrates et écologistes de Martinique",

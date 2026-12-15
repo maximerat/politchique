@@ -20,7 +20,11 @@ Cette fiche reprend les orientations portées par **Marine Tondelier**, secréta
 <details open>
 <summary><strong>Statut de la candidature</strong></summary>
 
-- **Statut :** **candidature déclarée**
+- **Statut :** **candidature retirée** le **dimanche 13 décembre 2026**. ([France 24][10], [franceinfo][11])
+- **Motif :** les adhérents des Écologistes approuvent à **67 %** des suffrages exprimés (participation de 75 % selon le parti) un **accord de coalition avec La France insoumise**, conclu après douze jours de négociations. Elle était alors créditée de 1 à 2 % dans les sondages. ([France 24][10])
+- **Contenu de l'accord :** ralliement à la candidature de **Jean-Luc Mélenchon**, participation de ministres écologistes à un éventuel gouvernement insoumis, et **95 circonscriptions** réservées aux Écologistes pour les législatives suivantes. ([France 24][10])
+- **Déclaration :** « Je quitte la course à l'Élysée, mais sûrement pas le débat présidentiel » ; elle précise qu'« une coalition, ce n'est pas une fusion ». ([France 24][10])
+- **Réactions :** le sénateur écologiste Yannick Jadot dénonce « un naufrage total » ; le camp de Raphaël Glucksmann dit garder sa « porte ouverte » aux écologistes. ([franceinfo][11])
 - **Annonce :** le **22 octobre 2025**, dans un entretien au *Nouvel Obs*. ([franceinfo][1])
 - **Désignation par son parti :** le **8 décembre 2025**, Les Écologistes la désignent comme leur candidate avec **86 %** des voix, face à Waleed Mouhali. Elle est donc **la** candidate des Écologistes : ni Yannick Jadot ni Sandrine Rousseau ne sont en course. ([Les Écologistes][7], [Wikipédia — Primaire de la gauche unitaire de 2026][3])
 - **Cadre initial :** sa candidature devait passer par la [primaire de la gauche unitaire](/primaires) prévue le 11 octobre 2026, avec Les Écologistes, Debout !, L'APRÈS et l'UDB. ([Wikipédia][3])
@@ -85,6 +89,8 @@ Cette fiche reprend les orientations portées par **Marine Tondelier**, secréta
 <details open>
 <summary><strong>Sources</strong></summary>
 
+- **France 24 : retrait et accord avec LFI** : vote des adhérents du 13 décembre 2026 et contenu de l'accord. ([France 24][10])
+- **franceinfo : ralliement à Jean-Luc Mélenchon** : déclarations et réactions. ([franceinfo][11])
 - **franceinfo — Annonce de candidature** — article sur la déclaration du 22 octobre 2025. ([franceinfo][1])
 - **Europe 1 — Candidature officielle** — reprise de l'annonce et du positionnement. ([Europe 1][5])
 - **Wikipédia — Marine Tondelier** — parcours, mandats, prises de position et procédure en diffamation. ([Wikipédia][2])
@@ -103,6 +109,8 @@ Cette fiche reprend les orientations portées par **Marine Tondelier**, secréta
 [7]: https://lesecologistes.fr/posts/4DGpyusxBAU4xQPexfncsx/marine-tondelier-designee-pour-representer-les-ecologistes-a-l-election-presidentielle "Marine Tondelier désignée pour représenter Les Écologistes à l'élection présidentielle"
 [8]: https://lcp.fr/actualites/les-adherents-du-ps-ont-decide-d-enterrer-la-primaire-marine-tondelier-acte-la-rupture "« Les adhérents du PS ont décidé d'enterrer la primaire » : Marine Tondelier acte la rupture"
 [9]: https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027 "Candidatures à l'élection présidentielle française de 2027 (Wikipédia)"
+[10]: https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon (France 24)"
+[11]: https://www.franceinfo.fr/politique/marine-tondelier/les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-l-election-presidentielle-de-2027_8328324.html "Les Écologistes se rallient à Jean-Luc Mélenchon pour l'élection présidentielle de 2027 (franceinfo)"
 
 ---
 

@@ -71,6 +71,8 @@ Au 27 février 2026, cette fiche ne s'appuie pas sur un document unique intitul�
 - Une **condamnation en première instance** (31 mars 2025) est rapportée dans l'affaire des assistants parlementaires, avec détail des peines prononcées. ([Le Monde][8])
 - Le **Conseil d'État** indique avoir confirmé une démission d'office de son mandat de conseillère départementale, en lien avec l'exécution provisoire de la peine d'inéligibilité. ([Conseil d'État][10])
 - Le **procès en appel** est documenté dans une analyse juridique publiée à l'ouverture de l'audience. ([Le Club des Juristes][9])
+- **Arrêt d'appel (7 juillet 2026) :** la cour d'appel de Paris la déclare **coupable de détournement de fonds publics** et la condamne à **trois ans d'emprisonnement dont deux avec sursis** (un an ferme aménageable sous bracelet électronique), **100 000 € d'amende** et **45 mois d'inéligibilité dont 30 avec sursis**. La partie ferme de l'inéligibilité (15 mois) ayant été exécutée depuis le 31 mars 2025, elle est **éligible** à la présidentielle. ([Toute l'Europe][13], [Public Sénat][14])
+- **Pourvoi en cassation :** elle s'est pourvue en cassation. La Cour de cassation examine le **16 décembre 2026** les questions prioritaires de constitutionnalité soulevées par la défense ; si elles ne sont pas transmises, le pourvoi **devrait être examiné le 4 mars 2027**, avant le premier tour. ([Ouest-France][15])
 
 ### Diffamation (affaire "La Cimade")
 
@@ -85,6 +87,9 @@ Au 27 février 2026, cette fiche ne s'appuie pas sur un document unique intitul�
 <details open>
 <summary><strong>Sources</strong></summary>
 
+- **Toute l'Europe (7 juillet 2026) : arrêt d'appel** : peines et éligibilité. ([Toute l'Europe][13])
+- **Public Sénat (7 juillet 2026) : délibéré en appel**. ([Public Sénat][14])
+- **Ouest-France (décembre 2026) : calendrier du pourvoi en cassation**. ([Ouest-France][15])
 - **RN — 22 mesures** (page officielle). ([RN - Rassemblement National][1])
 - **RN — Programme des Européennes 2024 (PDF)** (document officiel RN). ([RN - Rassemblement National][2])
 - **RN — Programme des Européennes 2024 (autre version PDF)** (document officiel RN). ([RN - Rassemblement National][3])
@@ -112,6 +117,9 @@ Au 27 février 2026, cette fiche ne s'appuie pas sur un document unique intitul�
 [10]: https://www.conseil-etat.fr/actualites/execution-provisoire-d-une-peine-d-ineligibilite-le-conseil-d-etat-confirme-la-demission-d-office-de-mme-marine-le-pen-de-son-mandat-de-conseille?utm_source=chatgpt.com "Exécution provisoire d'une peine d'inéligibilité"
 [11]: https://www.lemonde.fr/societe/article/2025/12/16/marine-le-pen-definitivement-condamnee-pour-diffamation-envers-la-cimade_6658177_3224.html?utm_source=chatgpt.com "Marine Le Pen définitivement condamnée pour diffamation ..."
 [12]: https://www.lacimade.org/presse/diffamation-a-lencontre-de-la-cimade-marine-le-pen-definitivement-condamnee/?utm_source=chatgpt.com "Marine Le Pen définitivement condamnée"
+[13]: https://www.touteleurope.eu/vie-politique-des-etats-membres/proces-des-assistants-du-rn-marine-le-pen-condamnee-en-appel-mais-eligible-a-l-election-presidentielle-2027/ "Procès des assistants du RN : Marine Le Pen condamnée en appel, mais éligible à l'élection présidentielle 2027 (Toute l'Europe)"
+[14]: https://www.publicsenat.fr/actualites/politique/direct-suivez-le-delibere-du-proces-en-appel-de-marine-le-pen "Marine Le Pen condamnée à 1 an ferme sous bracelet électronique et à 45 mois d'inéligibilité, dont 30 avec sursis (Public Sénat)"
+[15]: https://www.ouest-france.fr/societe/justice/proces-des-assistants-parlementaires-du-rn-lexamen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-d4eb5964-f4cb-11f1-9da8-b471bf7a4477 "L'examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027 (Ouest-France)"
 
 ---
 

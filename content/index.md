@@ -37,8 +37,8 @@ Chaque fiche précise si la **candidature est déclarée** (annonce publique), s
 - [Natacha Polony (Nous sommes la France)](/candidats/natacha-polony)
 - [Bruno Retailleau (Les Républicains)](/candidats/bruno-retailleau)
 - [Teddy Riner (sans étiquette)](/candidats/teddy-riner)
+- [Erwan Rohou (Mouvement écologiste indépendant)](/candidats/erwan-rohou)
 - [Fabien Roussel (Parti communiste français)](/candidats/fabien-roussel)
-- [Marine Tondelier (Les Écologistes)](/candidats/marine-tondelier)
 - [Dominique de Villepin (La France humaniste)](/candidats/dominique-de-villepin)
 - [Éric Zemmour (Reconquête)](/candidats/eric-zemmour)
 
@@ -52,6 +52,7 @@ Chaque fiche précise si la **candidature est déclarée** (annonce publique), s
 - [Emmanuel Maurel (Gauche républicaine et socialiste)](/candidats/emmanuel-maurel) : battu à la primaire, soutient Raphaël Glucksmann
 - [Ségolène Royal (Parti socialiste)](/candidats/segolene-royal) : battue à la primaire, soutien conditionnel à Raphaël Glucksmann
 - [François Ruffin (Debout !)](/candidats/francois-ruffin) : retrait le 21 novembre 2026, sans soutenir de candidat
+- [Marine Tondelier (Les Écologistes)](/candidats/marine-tondelier) : retrait le 13 décembre 2026, soutient Jean-Luc Mélenchon
 
 ## Hors course
 
